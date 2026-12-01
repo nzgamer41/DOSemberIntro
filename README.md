@@ -99,3 +99,8 @@ Fixes on top of stock libmikmod:
 - Music: joule and ko0x, "caroline in neon hot pants"
 - [libmikmod](https://mikmod.sourceforge.net/) 3.3.13 (LGPL)
 - CWSDPMI by Charles W. Sandmann, shipped with its documentation as its licence requires
+- `src/gdbstub.h` from the [dos-dev](https://marketplace.visualstudio.com/items?itemName=badlogicgames.dos-dev) template by Mario Zechner (MIT)
+
+## License
+
+The code is under the MIT License; see [LICENSE](LICENSE). The music is not covered by it and belongs to its authors. libmikmod is under the LGPL ([COPYING.LIB](COPYING.LIB)). `LICENSE` lists every third-party component and its terms, and both files are included in the release zip.

@@ -1,0 +1,49 @@
+MIT License
+
+Copyright (c) 2026 Alexander Cheer
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Third-party components
+-------------------------------------------------------------------------------
+
+The MIT License above does not apply to the following, which keep their own
+terms:
+
+assets/music.xm
+    "caroline in neon hot pants" by joule and ko0x. All rights reserved by
+    its authors; included with permission. It is not covered by the MIT
+    License and may not be reused without the authors' permission.
+
+libs/libmikmod.a, libs/libmikmod.a.orig, libs/libmikmod-gus-irq9.patch
+    libmikmod 3.3.13, Copyright (C) the libmikmod authors, licensed under the
+    GNU Library General Public License version 2 or (at your option) any
+    later version. See COPYING.LIB. The full library source is available at
+    https://mikmod.sourceforge.net/ and libs/libmikmod-gus-irq9.patch holds
+    this project's changes to it. To relink MAIN.EXE against a modified
+    libmikmod, rebuild from this repository as described in README.md.
+
+src/gdbstub.h
+    Based on the dos-dev VS Code extension template.
+    Copyright (c) 2022 Mario Zechner. MIT License (same terms as above).
+
+extras/cwsdpmi/CWSDPMI.EXE, extras/cwsdpmi/CWSDPMI.DOC
+    CWSDPMI, Copyright (C) 1995-2010 Charles W. Sandmann. Redistributed under
+    the terms in CWSDPMI.DOC.

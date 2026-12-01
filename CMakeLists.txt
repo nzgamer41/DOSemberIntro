@@ -23,8 +23,9 @@ target_link_libraries(main ${CMAKE_SOURCE_DIR}/libs/libmikmod.a)
 
 # Distribution zip
 # `cmake --build build --target dist` writes build/<DIST_NAME>.zip containing
-# main.exe, every .BAT in extras/, the assets folder, and CWSDPMI.EXE with
-# its doc (the CWSDPMI licence requires shipping them together).
+# main.exe, every .BAT in extras/, the assets folder, CWSDPMI.EXE with
+# its doc (the CWSDPMI licence requires shipping them together), LICENSE as
+# LICENSE.TXT, and COPYING.LIB (libmikmod is statically linked, LGPL).
 set(DIST_NAME "DCDIST" CACHE STRING "Base name of the distribution zip")
 
 function(add_dist_zip target exe_name zip_name)
@@ -43,6 +44,10 @@ function(add_dist_zip target exe_name zip_name)
         COMMAND ${CMAKE_COMMAND} -E make_directory ${stage}
         COMMAND ${CMAKE_COMMAND} -E copy ${CMAKE_BINARY_DIR}/${exe_name} ${stage}/
         COMMAND ${CMAKE_COMMAND} -E copy ${bat_files} ${cwsdpmi} ${stage}/
+        COMMAND ${CMAKE_COMMAND} -E copy
+            ${CMAKE_CURRENT_SOURCE_DIR}/LICENSE ${stage}/LICENSE.TXT
+        COMMAND ${CMAKE_COMMAND} -E copy
+            ${CMAKE_CURRENT_SOURCE_DIR}/COPYING.LIB ${stage}/COPYING.LIB
         COMMAND ${CMAKE_COMMAND} -E copy_directory
             ${CMAKE_CURRENT_SOURCE_DIR}/assets ${stage}/assets
         COMMAND ${CMAKE_COMMAND} -E rm -f ${zip}
