@@ -44,6 +44,8 @@ Both batch files are in the zip, and each appends every run to `DEBUG.LOG`.
 
 ## Building
 
+To simplify cross-compiling on modern hardware, I recommend Visual Studio Code (or a compatible fork) and the dos-dev extension found [here](https://marketplace.visualstudio.com/items?itemName=badlogicgames.dos-dev). This is how I developed it on my modern PC. For testing I just used an FTP server to copy the files to real hardware.
+
 You need:
 
 - A DJGPP cross-compiler (gcc 12) with a CMake toolchain file, plus Ninja. The VS Code settings expect them under `~/.dos/` (`~/.dos/toolchain-djgpp.cmake`, `~/.dos/ninja`, `~/.dos/djgpp/`).
