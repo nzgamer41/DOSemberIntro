@@ -1,4 +1,4 @@
-# cracktro2
+# DOSember Intro 2026
 
 A cracktro-style DOS intro made for [DOSember 2026](https://dosember.com). It runs in VGA mode 13h: a logo slides in over a twinkling starfield, a sine-wave text scroller runs along the bottom, and an XM module plays through a Sound Blaster or Gravis UltraSound.
 
